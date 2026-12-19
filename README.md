@@ -36,6 +36,10 @@ Master's Student at the University of South Florida <br>
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PX4](https://img.shields.io/badge/PX4-000000?style=for-the-badge&logo=data:image/svg+xml;base64,<BASE64_SVG>)
+![Gazebo](https://img.shields.io/badge/Gazebo-F5792A?style=for-the-badge&logoColor=white)
+
+
 
 ### Learning
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
