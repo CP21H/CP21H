@@ -2,7 +2,7 @@
 
 ## Who am I?
 Software Engineer Intern <br>
-TypeScript • Python • C/C++ <br>
+C/C++ • Python • TypeScript <br>
 Master's Student at the University of South Florida <br>
 
 ## Stacks
